@@ -6,4 +6,6 @@ Welcome to the expertiza-mailer-refactor wiki!
 
 [Deployed app](http://152.7.177.156:8080/)
 
+- Login: U: instructor6, P: password
+
 [Pull request](https://github.com/expertiza/expertiza/pull/2469)
